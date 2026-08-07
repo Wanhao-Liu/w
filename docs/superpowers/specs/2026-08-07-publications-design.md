@@ -19,3 +19,9 @@ The pipeline figures will be saved below `images/` in one directory per paper. T
 ## Verification
 
 Validate the HTML structure and link targets, inspect the local page at desktop and mobile widths, confirm all three figures render, then commit and push the update to the configured `Wanhao-Liu` remote.
+
+## CrossScope Media Revision
+
+Replace the CrossScope pipeline image with the project's subtitled teaser video at `https://wanhao-liu.github.io/CrossScope/static/videos/final_en_subtitled_compact.mp4`. Preserve the project's muted, looping, autoplaying, and user-controllable playback behavior. Add a `webpage` link to `https://wanhao-liu.github.io/CrossScope/`.
+
+Use a shared preview container for the three new publication entries so images and video occupy a consistent visual height while retaining their full aspect ratios. Verify the revised media presentation and link behavior at desktop and mobile widths.

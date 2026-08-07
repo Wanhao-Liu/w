@@ -55,10 +55,29 @@
       border-width: 1px;
       border-color: Black;
   }
+  .publication-media {
+    width: 100%;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .publication-media img,
+  .publication-media video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 15px;
+  }
+  .publication-media video {
+    background: #000;
+  }
   @media only screen and (max-width: 600px) {
     body { margin: 0; }
     table { width: 100% !important; max-width: 100% !important; }
     td { padding: 8px !important; }
+    .publication-media { height: 130px; }
   }
   </style>
   <link rel="shortcut icon" href="images/Agent.png">
@@ -162,9 +181,9 @@
 <table width="100%" align="center" border="0" cellspacing="0" cellpadding="15">
 
   <tr>
-    <td width="40%" valign="top" align="center"><a href="https://arxiv.org/abs/2608.03895">
-    <img src="images/NCGR/pipeline.png" alt="NCGR pipeline overview" width="90%" style="padding-top:0px;padding-bottom:0px;border-radius:15px;">
-    </a></td>
+    <td width="40%" valign="top" align="center"><div class="publication-media"><a href="https://arxiv.org/abs/2608.03895">
+    <img src="images/NCGR/pipeline.png" alt="NCGR pipeline overview">
+    </a></div></td>
     <td width="60%" valign="top">
       <p><a href="https://arxiv.org/abs/2608.03895" id="NCGR">
       <heading>NCGR: Noise-Conditional Gated Rectification for Camera Extrinsic Perturbations in BEV 3D Object Detection</heading></a><br>
@@ -181,9 +200,11 @@
   </tr>
 
   <tr>
-    <td width="40%" valign="top" align="center"><a href="https://arxiv.org/abs/2608.03211">
-    <img src="images/CrossScope/pipeline.png" alt="CrossScope pipeline overview" width="90%" style="padding-top:0px;padding-bottom:0px;border-radius:15px;">
-    </a></td>
+    <td width="40%" valign="top" align="center"><div class="publication-media">
+    <video controls autoplay loop muted playsinline preload="metadata" aria-label="CrossScope project teaser">
+      <source src="https://wanhao-liu.github.io/CrossScope/static/videos/final_en_subtitled_compact.mp4" type="video/mp4">
+    </video>
+    </div></td>
     <td width="60%" valign="top">
       <p><a href="https://arxiv.org/abs/2608.03211" id="CROSSSCOPE">
       <heading>CrossScope: A Role-Asymmetric World Model for Joint Dual-Scope Surgical Video Prediction</heading></a><br>
@@ -191,6 +212,7 @@
       2026 <i>arXiv preprint</i><br>
       </p>
       <div class="paper" id="crossscope">
+      <a href="https://wanhao-liu.github.io/CrossScope/">webpage</a> |
       <a href="https://arxiv.org/pdf/2608.03211">pdf</a> |
       <a href="javascript:toggleblock('crossscope_abs')">abstract</a> |
       <a href="https://arxiv.org/abs/2608.03211">arXiv</a>
@@ -200,9 +222,9 @@
   </tr>
 
   <tr>
-    <td width="40%" valign="top" align="center"><a href="https://arxiv.org/abs/2608.01221">
-    <img src="images/EndoWAM/pipeline.png" alt="EndoWAM pipeline overview" width="90%" style="padding-top:0px;padding-bottom:0px;border-radius:15px;">
-    </a></td>
+    <td width="40%" valign="top" align="center"><div class="publication-media"><a href="https://arxiv.org/abs/2608.01221">
+    <img src="images/EndoWAM/pipeline.png" alt="EndoWAM pipeline overview">
+    </a></div></td>
     <td width="60%" valign="top">
       <p><a href="https://arxiv.org/abs/2608.01221" id="ENDOWAM">
       <heading>EndoWAM: A Grounded World-Action Model for Generalizable Endoscopic Navigation</heading></a><br>
